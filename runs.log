@@ -4079,3 +4079,4 @@
 {"at":"2026-11-29T18:43:19.446Z","key":"s12sponsor-crossplay","outcome":"delta","status":200,"durationMs":196,"count":10000,"changed":1357,"removed":20,"file":"delta-2026-11-29T18-43-19Z.json.gz","bytes":24157,"sha256":"97b44fa21c740cd874492a30a780668f577ea4e5e0183f4d9f94a68aa230561f"}
 {"at":"2026-11-29T18:51:22.491Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":283,"count":10000,"sha256":"f53c9ea13ff8c2df0cc5cdf86ba63551da02ce1b121803c1dd0ef68575d707cb"}
 {"at":"2026-11-29T18:53:13.327Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":360,"count":10000,"sha256":"f53c9ea13ff8c2df0cc5cdf86ba63551da02ce1b121803c1dd0ef68575d707cb"}
+{"at":"2026-11-29T19:03:14.811Z","key":"s12-crossplay","outcome":"delta","status":200,"durationMs":705,"count":10000,"changed":442,"removed":33,"file":"delta-2026-11-29T19-03-14Z.json.gz","bytes":11478,"sha256":"7448d9829f8336aa785a89f39cddf2d4c092ff774870dc0baaa1b723d56c70b4"}
