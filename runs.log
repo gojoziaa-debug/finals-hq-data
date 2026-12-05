@@ -4794,3 +4794,4 @@
 {"at":"2026-12-05T13:23:31.287Z","key":"s12soloshowdown-crossplay","outcome":"delta","status":200,"durationMs":256,"count":10000,"changed":42,"removed":3,"file":"delta-2026-12-05T13-23-31Z.json.gz","bytes":1593,"sha256":"4d5d409c257ce2af289b3bb3ddf3bd8353f3a2f73416ac8636d30289df25f90a"}
 {"at":"2026-12-05T13:29:57.532Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":527,"count":10000,"sha256":"0b9e5b95dbe9f7f7ac601120bd1f62cfb3a7fce98b6e278a96d01f7ad92caf93"}
 {"at":"2026-12-05T13:33:13.906Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":378,"count":10000,"sha256":"0b9e5b95dbe9f7f7ac601120bd1f62cfb3a7fce98b6e278a96d01f7ad92caf93"}
+{"at":"2026-12-05T13:43:14.605Z","key":"s12-crossplay","outcome":"delta","status":200,"durationMs":465,"count":10000,"changed":217,"removed":14,"file":"delta-2026-12-05T13-43-14Z.json.gz","bytes":5767,"sha256":"371196f03f49545d8f53ce82d6cad7b5f2644fb83a296c4b625bd238346eae75"}
