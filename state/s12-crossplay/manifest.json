@@ -102,6 +102,12 @@
       "at": "2026-12-07T20:53:23.349Z",
       "sha256": "824f99b961cb10d6758f95428cd44874de0c62e907ede1570f4c4e76cf812367",
       "count": 10000
+    },
+    {
+      "file": "delta-2026-12-07T21-23-10Z.json.gz",
+      "at": "2026-12-07T21:23:10.780Z",
+      "sha256": "392ce47e17c7edf7c87e999800ee4b72be4337975500df4c21915bee0bd88ecd",
+      "count": 10000
     }
   ],
   "base": {
@@ -111,10 +117,10 @@
     "count": 10000
   },
   "lastRun": {
-    "at": "2026-12-07T21:13:12.892Z",
-    "outcome": "unchanged",
-    "sha256": "824f99b961cb10d6758f95428cd44874de0c62e907ede1570f4c4e76cf812367",
+    "at": "2026-12-07T21:23:10.780Z",
+    "outcome": "delta",
+    "sha256": "392ce47e17c7edf7c87e999800ee4b72be4337975500df4c21915bee0bd88ecd",
     "count": 10000
   },
-  "lastSuccessAt": "2026-12-07T21:13:12.892Z"
+  "lastSuccessAt": "2026-12-07T21:23:10.780Z"
 }
