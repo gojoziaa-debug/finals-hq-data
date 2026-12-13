@@ -6494,3 +6494,4 @@
 {"at":"2026-12-13T20:03:15.151Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":530,"count":10000,"sha256":"629710024a314449a52908a2fc4a44164ef7768767e99198beaee0ed67503110"}
 {"at":"2026-12-13T20:03:17.690Z","key":"s12worldtour-crossplay","outcome":"delta","status":200,"durationMs":216,"count":10000,"changed":1832,"removed":24,"file":"delta-2026-12-13T20-03-17Z.json.gz","bytes":35654,"sha256":"d38c201edd3f50d2ecdf6f36818bdce6a2134009620144231f90942092acd603"}
 {"at":"2026-12-13T20:03:20.046Z","key":"s12sponsor-crossplay","outcome":"delta","status":200,"durationMs":375,"count":10000,"changed":1897,"removed":39,"file":"delta-2026-12-13T20-03-20Z.json.gz","bytes":35115,"sha256":"59fa383d314dc496433e234624c58c64e78c11735f869bd886dfe200dac108b7"}
+{"at":"2026-12-13T20:13:14.909Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":283,"count":10000,"sha256":"629710024a314449a52908a2fc4a44164ef7768767e99198beaee0ed67503110"}
