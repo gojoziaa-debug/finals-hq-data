@@ -6,109 +6,18 @@
     "rank",
     "change"
   ],
-  "deltas": [
-    {
-      "file": "delta-2026-12-13T20-03-17Z.json.gz",
-      "at": "2026-12-13T20:03:17.690Z",
-      "sha256": "d38c201edd3f50d2ecdf6f36818bdce6a2134009620144231f90942092acd603",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-13T21-03-16Z.json.gz",
-      "at": "2026-12-13T21:03:16.866Z",
-      "sha256": "b984137a20a9222290d9d89540de64f4e82074cdcd8f51e605c72b3984662952",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-13T22-03-17Z.json.gz",
-      "at": "2026-12-13T22:03:17.526Z",
-      "sha256": "e4414e8a4498815979aaaa8bc51c73cf9c640bd5418d7e7d73b8b0aa90301e13",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-13T23-03-17Z.json.gz",
-      "at": "2026-12-13T23:03:17.467Z",
-      "sha256": "ab256a9cde58e722293acde0369889c89db9ff1e068be817cffcfd874dfb2dc1",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T00-03-19Z.json.gz",
-      "at": "2026-12-14T00:03:19.588Z",
-      "sha256": "c5dbb74b455959695381bb4df0efaaa82f2ec813d1cd60c9e344713779eca723",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T01-13-35Z.json.gz",
-      "at": "2026-12-14T01:13:35.189Z",
-      "sha256": "00f90eaa99ab4d0eda661d1e35630be3ad160baec31b5321f10973958bdd93a3",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T02-33-44Z.json.gz",
-      "at": "2026-12-14T02:33:44.795Z",
-      "sha256": "7a37b44379c5c1afb69007d02dc8789e016d42449e77cd836ec4afa5711efa15",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T04-13-48Z.json.gz",
-      "at": "2026-12-14T04:13:48.612Z",
-      "sha256": "6cc8ad8a96ffd1071b32cb4f816de182f1caf1bad33987b74067accf61c4a1ad",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T05-13-36Z.json.gz",
-      "at": "2026-12-14T05:13:36.901Z",
-      "sha256": "d592a85df3759af3e6c4608298c31916403c5135f54334bdbd32618a179d69cb",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T13-43-20Z.json.gz",
-      "at": "2026-12-14T13:43:20.646Z",
-      "sha256": "e7fbb980fd6246c785cc7d88e5ac9a42ca307de13564efa94c075eda098c0f5c",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T14-43-18Z.json.gz",
-      "at": "2026-12-14T14:43:18.800Z",
-      "sha256": "1db51f29e240b03180914b24fd1aea44b1878f007e82eb50fbf0d2149bfd82b3",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T15-43-25Z.json.gz",
-      "at": "2026-12-14T15:43:25.375Z",
-      "sha256": "1411d941c1be4d821c51fab3a79d1dd0c8cbe8e2e8120b6892f518aa89dfe6f5",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T16-43-20Z.json.gz",
-      "at": "2026-12-14T16:43:20.618Z",
-      "sha256": "3ea45efbae2a15b054203b2efc7388d60ceb3f8d55932114e74ce19a1d11bccf",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T17-43-20Z.json.gz",
-      "at": "2026-12-14T17:43:20.701Z",
-      "sha256": "aaed5f1a4e65750d5c9c07c3e3dd1c9703b24483fa96722de6d96bdd850afe5c",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-14T18-43-18Z.json.gz",
-      "at": "2026-12-14T18:43:18.090Z",
-      "sha256": "f4c4f6171cef0afaa07391f40742429de150da5edb70cf9a9b4325f8d00f27ef",
-      "count": 10000
-    }
-  ],
+  "deltas": [],
   "base": {
-    "file": "full-2026-12-13T19-03-20Z.json.gz",
-    "at": "2026-12-13T19:03:20.793Z",
-    "sha256": "5627f11f1dabfd1c53db94e76ae38c3e3adb9d933c3a76746ac23655ac514be8",
+    "file": "full-2026-12-14T21-34-26Z.json.gz",
+    "at": "2026-12-14T21:34:26.522Z",
+    "sha256": "63454d86233b1a22c5b921170ea9760f09b882ca43126f213357531da9d35e51",
     "count": 10000
   },
   "lastRun": {
-    "at": "2026-12-14T18:43:18.090Z",
-    "outcome": "delta",
-    "sha256": "f4c4f6171cef0afaa07391f40742429de150da5edb70cf9a9b4325f8d00f27ef",
+    "at": "2026-12-14T21:34:26.522Z",
+    "outcome": "full",
+    "sha256": "63454d86233b1a22c5b921170ea9760f09b882ca43126f213357531da9d35e51",
     "count": 10000
   },
-  "lastSuccessAt": "2026-12-14T18:43:18.090Z"
+  "lastSuccessAt": "2026-12-14T21:34:26.522Z"
 }
