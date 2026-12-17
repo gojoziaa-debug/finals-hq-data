@@ -6,151 +6,18 @@
     "rank",
     "change"
   ],
-  "deltas": [
-    {
-      "file": "delta-2026-12-16T06-53-32Z.json.gz",
-      "at": "2026-12-16T06:53:32.602Z",
-      "sha256": "b17ead80a3b484d512661af5da9bcb9ac074d7ac6be7e4277697ef9de0fba90d",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T08-13-35Z.json.gz",
-      "at": "2026-12-16T08:13:35.746Z",
-      "sha256": "3c24ccfc55aa213e3c3585b9dd1334cec5f144321a8e1b66ab5511e381d77599",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T09-33-46Z.json.gz",
-      "at": "2026-12-16T09:33:46.010Z",
-      "sha256": "93a44a90c0aba2d1ac0714d010a52b526e2987ca3d6efc46aa1d7e4ff5bed88e",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T11-13-16Z.json.gz",
-      "at": "2026-12-16T11:13:16.770Z",
-      "sha256": "21cc27614da9bad2daecdcd237b3d6bd4965248c904fc409feb7f9a89d792788",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T12-13-21Z.json.gz",
-      "at": "2026-12-16T12:13:21.240Z",
-      "sha256": "c0d19f1eb5d13cc3f680350be58d47eead4b775a9ee09eda611155bc685af2b3",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T13-13-18Z.json.gz",
-      "at": "2026-12-16T13:13:18.798Z",
-      "sha256": "e5c57edc3e480c60364f82dbf910bbcf96527e6817968fae5c81264b0dcef51f",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T14-13-20Z.json.gz",
-      "at": "2026-12-16T14:13:20.108Z",
-      "sha256": "f0a3d7060ea746746511acde51eab1455f682b99e949f7fffe719ea248403128",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T15-13-19Z.json.gz",
-      "at": "2026-12-16T15:13:19.247Z",
-      "sha256": "ecfadebdde18908c48931a9127de640750c759c84b7affac3ea5c01915405b36",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T16-13-17Z.json.gz",
-      "at": "2026-12-16T16:13:17.215Z",
-      "sha256": "b96e88b6aec70e960172a6e3c3abe698ddd8ab991d87ba6cb3bc15837cd9a810",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T17-13-17Z.json.gz",
-      "at": "2026-12-16T17:13:17.840Z",
-      "sha256": "735cbd609c72987a63e3398dae455ff8ee4d0fb705498c5451263df5903af534",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T18-13-18Z.json.gz",
-      "at": "2026-12-16T18:13:18.407Z",
-      "sha256": "661a9d3d525265f62ef5b418e7290636f0741be886248f26718fbd9b461e1dc7",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T19-13-49Z.json.gz",
-      "at": "2026-12-16T19:13:49.105Z",
-      "sha256": "d13125d990e54e5fc8fb21c5e2e4a3d490873ec0869b6e92f285194099bddf4d",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T20-13-27Z.json.gz",
-      "at": "2026-12-16T20:13:27.863Z",
-      "sha256": "8f61e4fbe8894b8ceebe0b549c6f26e13a363b996088314eae86d33b501ed2bb",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T21-13-36Z.json.gz",
-      "at": "2026-12-16T21:13:36.566Z",
-      "sha256": "b344202264c74ddd2a39b2812ad2aa43313d9498a4e4e5cbdd5fadc6375f53e6",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T22-13-16Z.json.gz",
-      "at": "2026-12-16T22:13:16.232Z",
-      "sha256": "2ffb0d320cc62d6c7a5a545680fb46ff5c6ac2f30c4df06cbe9f74ac59b528bb",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-16T23-13-23Z.json.gz",
-      "at": "2026-12-16T23:13:23.291Z",
-      "sha256": "622b1293c5d472a4cddd45c6f5c62c27007ccc2f7f96bb464abd01ec10c9d95d",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-17T00-13-20Z.json.gz",
-      "at": "2026-12-17T00:13:20.658Z",
-      "sha256": "f7283769ff0dd88301bb7c164b1ede93e5eb056c9dd09ca001c1a2c3e78e6259",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-17T01-13-19Z.json.gz",
-      "at": "2026-12-17T01:13:19.858Z",
-      "sha256": "969d2a05cd8e32ded33085aa8441ab6464e66a8acb9093c50b314b2847e1a649",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-17T02-13-17Z.json.gz",
-      "at": "2026-12-17T02:13:17.086Z",
-      "sha256": "82143a42de1e17bc79108952f2078bb52d049ffb5200bd8b4663ac584059e709",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-17T03-13-24Z.json.gz",
-      "at": "2026-12-17T03:13:24.423Z",
-      "sha256": "997cec3a6144d3f5033999fea7a26f4d9742a2e39c2c024c13f686f0fd8e2dfb",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-17T04-13-19Z.json.gz",
-      "at": "2026-12-17T04:13:19.588Z",
-      "sha256": "c3682e2a02183de4ff88e371d31305efbb93fb11d9eb35f38a9ba7288b362dad",
-      "count": 10000
-    },
-    {
-      "file": "delta-2026-12-17T05-13-17Z.json.gz",
-      "at": "2026-12-17T05:13:17.933Z",
-      "sha256": "3e6fd166fca7e43ab9c59b5a87556bdea2a94aae0e5bc18b1cb3b69618aa8c2f",
-      "count": 10000
-    }
-  ],
+  "deltas": [],
   "base": {
-    "file": "full-2026-12-16T05-33-36Z.json.gz",
-    "at": "2026-12-16T05:33:36.012Z",
-    "sha256": "d4a065703881bf4a4e84bc4e808c7df4870b752b2c042a82eb5502e6a4f95641",
+    "file": "full-2026-12-17T06-13-17Z.json.gz",
+    "at": "2026-12-17T06:13:17.439Z",
+    "sha256": "15e6821ae9a8d8b5c3b6c76bc142eb5f07636e6f797b8748feac2c40113d0f78",
     "count": 10000
   },
   "lastRun": {
-    "at": "2026-12-17T05:13:17.933Z",
-    "outcome": "delta",
-    "sha256": "3e6fd166fca7e43ab9c59b5a87556bdea2a94aae0e5bc18b1cb3b69618aa8c2f",
+    "at": "2026-12-17T06:13:17.439Z",
+    "outcome": "full",
+    "sha256": "15e6821ae9a8d8b5c3b6c76bc142eb5f07636e6f797b8748feac2c40113d0f78",
     "count": 10000
   },
-  "lastSuccessAt": "2026-12-17T05:13:17.933Z"
+  "lastSuccessAt": "2026-12-17T06:13:17.439Z"
 }
