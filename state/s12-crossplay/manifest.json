@@ -33,10 +33,10 @@
     "count": 10000
   },
   "lastRun": {
-    "at": "2026-12-22T17:33:17.533Z",
-    "outcome": "delta",
+    "at": "2026-12-22T17:38:46.429Z",
+    "outcome": "unchanged",
     "sha256": "7bafe0e5690bf612a1cf3d44c134dff5b40ad74552ac45bcc007338f461628be",
     "count": 10000
   },
-  "lastSuccessAt": "2026-12-22T17:33:17.533Z"
+  "lastSuccessAt": "2026-12-22T17:38:46.429Z"
 }
