@@ -9517,3 +9517,4 @@
 {"at":"2026-12-31T20:53:31.085Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":335,"count":10000,"sha256":"9e084c5c9207fa494bd5e59489e1f70c921fc7adbdd0cf860d1824d42364d6cc"}
 {"at":"2026-12-31T21:03:42.218Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":345,"count":10000,"sha256":"9e084c5c9207fa494bd5e59489e1f70c921fc7adbdd0cf860d1824d42364d6cc"}
 {"at":"2026-12-31T21:13:19.140Z","key":"s12-crossplay","outcome":"unchanged","status":200,"durationMs":212,"count":10000,"sha256":"9e084c5c9207fa494bd5e59489e1f70c921fc7adbdd0cf860d1824d42364d6cc"}
+{"at":"2026-12-31T21:23:23.005Z","key":"s12-crossplay","outcome":"delta","status":200,"durationMs":775,"count":10000,"changed":233,"removed":12,"file":"delta-2026-12-31T21-23-23Z.json.gz","bytes":6075,"sha256":"c05fbeb11dc4b5761a72105d1c51bfb849da4cee3315a7a25b80dcfd1f3b240c"}
