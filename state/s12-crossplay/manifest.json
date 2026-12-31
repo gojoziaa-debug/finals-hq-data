@@ -6,7 +6,14 @@
     "rank",
     "change"
   ],
-  "deltas": [],
+  "deltas": [
+    {
+      "file": "delta-2026-12-31T17-33-31Z.json.gz",
+      "at": "2026-12-31T17:33:31.281Z",
+      "sha256": "c01650b64fc288c9d9da056f3474062cc3cd1dc15da89dc393efe3168b9876d9",
+      "count": 10000
+    }
+  ],
   "base": {
     "file": "full-2026-12-31T17-03-32Z.json.gz",
     "at": "2026-12-31T17:03:32.086Z",
@@ -14,10 +21,10 @@
     "count": 10000
   },
   "lastRun": {
-    "at": "2026-12-31T17:23:25.936Z",
-    "outcome": "unchanged",
-    "sha256": "fd2016c9ccaafd4316edfa622181383993053f435bc0330f8ed9abac197d23ca",
+    "at": "2026-12-31T17:33:31.281Z",
+    "outcome": "delta",
+    "sha256": "c01650b64fc288c9d9da056f3474062cc3cd1dc15da89dc393efe3168b9876d9",
     "count": 10000
   },
-  "lastSuccessAt": "2026-12-31T17:23:25.936Z"
+  "lastSuccessAt": "2026-12-31T17:33:31.281Z"
 }
